@@ -1,10 +1,6 @@
 {
   "name": "LayerZero Devtools",
-  "build": {
-    "context": "..",
-    "dockerfile": "../Dockerfile",
-    "target": "base"
-  },
+  "image": "ghcr.io/layerzero-labs/devtools-dev-base:latest",
   "mounts": ["type=volume,target=${containerWorkspaceFolder}/node_modules"],
   "runArgs": ["--env-file", ".env"],
   "features": {
